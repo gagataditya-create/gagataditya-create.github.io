@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.gagataditya.simulasitka",
+        "sha256_cert_fingerprints": ["0C:25:DD:48:95:F0:19:1F:DE:4E:8A:77:A8:76:68:1C:4E:8D:55:10:F2:BA:2E:98:1F:3A:E6:F0:F4:91:C3:34"]
+      }
+    }]
